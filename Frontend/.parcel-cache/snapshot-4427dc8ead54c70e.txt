@@ -29,7 +29,7 @@
 71E:\minorProject\Project\Frontend\node_modules\supports-color\browser.js134242500376423263 0
 93E:\minorProject\Project\Frontend\node_modules\@parcel\watcher\src\shared\BruteForceBackend.cc134242500100285104 0
 100E:\minorProject\Project\Frontend\node_modules\react-refresh\cjs\react-refresh-runtime.development.js134242500358851814 0
-37E:\minorProject\Project\Frontend\.env134260077131781074 0
+37E:\minorProject\Project\Frontend\.env134260106619195730 0
 78E:\minorProject\Project\Frontend\node_modules\browserify-sign\browser\index.js134242500173410139 0
 101E:\minorProject\Project\Frontend\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\sample-bdb.txt134242500292297366 0
 74E:\minorProject\Project\Frontend\node_modules\react-icons\hi2\package.json134242500346913007 0
@@ -70,7 +70,7 @@
 74E:\minorProject\Project\Frontend\node_modules\validator\es\lib\unescape.js134242500394736059 0
 65E:\minorProject\Project\Frontend\node_modules\create-hash\test.js134242500242418049 0
 85E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\autofocus.js134242500181325248 0
-37E:\minorProject\Project\Frontend\dist134260075391279700 1
+37E:\minorProject\Project\Frontend\dist134260124002246766 1
 54E:\minorProject\Project\Frontend\src\home\src\index.js134242500410496173 0
 95E:\minorProject\Project\Frontend\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\module.h134242500291416691 0
 54E:\minorProject\Project\Frontend\node_modules\msgpackr134259705758498504 1
@@ -284,7 +284,7 @@
 92E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\text-size-adjust.js134242500212505703 0
 70E:\minorProject\Project\Frontend\node_modules\weak-lru-cache\README.md134242500403415277 0
 91E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\css-unset-value.js134242500192554948 0
-62E:\minorProject\Project\Frontend\src\home\src\FeatureStrip.css134242500409886174 0
+62E:\minorProject\Project\Frontend\src\home\src\FeatureStrip.css134260122462617892 0
 70E:\minorProject\Project\Frontend\node_modules\gopd\.github\FUNDING.yml134242500270016197 0
 81E:\minorProject\Project\Frontend\node_modules\type-fest\source\promise-value.d.ts134242500382155284 0
 71E:\minorProject\Project\Frontend\node_modules\react-icons\hi\index.d.ts134242500346177545 0
@@ -303,7 +303,7 @@
 57E:\minorProject\Project\Frontend\node_modules\glob-parent134259705669896412 1
 70E:\minorProject\Project\Frontend\node_modules\@parcel\watcher\src\wasm134259705278450767 1
 79E:\minorProject\Project\Frontend\node_modules\type-fest\source\stringified.d.ts134242500382693683 0
-48E:\minorProject\Project\Frontend\dist\index.html134260075389551641 0
+48E:\minorProject\Project\Frontend\dist\index.html134260124000672657 0
 56E:\minorProject\Project\Frontend\node_modules\micromatch134259705741399183 1
 80E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\heif.js134242500198878122 0
 89E:\minorProject\Project\Frontend\node_modules\@parcel\core\test\fixtures\invalid-distpath134259705151195735 1
@@ -332,7 +332,7 @@
 68E:\minorProject\Project\Frontend\node_modules\msgpackr\dist\node.cjs134242500310729348 0
 103E:\minorProject\Project\Frontend\node_modules\@swc\helpers\src\_class_static_private_field_spec_get.mjs134242500131915018 0
 52E:\minorProject\Project\Frontend\src\Components\auth134259705998086250 1
-53E:\minorProject\Project\Frontend\src\Components\pages134259706001704435 1
+53E:\minorProject\Project\Frontend\src\Components\pages134260083659190319 1
 86E:\minorProject\Project\Frontend\node_modules\@swc\helpers\_\_interop_require_wildcard134259705350182084 1
 73E:\minorProject\Project\Frontend\node_modules\validator\es\lib\isAfter.js134242500388440345 0
 77E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\regions\MN.js134242500227571956 0
@@ -389,10 +389,16 @@
 62E:\minorProject\Project\Frontend\node_modules\has-flag\license134242500270447385 0
 80E:\minorProject\Project\Frontend\node_modules\@parcel\runtime-service-worker\src134259705226749555 1
 75E:\minorProject\Project\Frontend\src\Components\pages\AdminPostsManager.css134242500407446174 0
-93E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\requests\WriteBundleRequest.js134242500028760044 0
-62E:\minorProject\Project\Frontend\src\Components\pages\Cart.css134242600233193757 0
+74E:\minorProject\Project\Frontend\node_modules\minimatch\dist\esm\escape.js134242563732972869 0
+51E:\minorProject\Project\Frontend\node_modules\bn.js134259705408692749 1
+76E:\minorProject\Project\Frontend\node_modules\react-router-dom\dist\index.js134242500361674038 0
+68E:\minorProject\Project\Frontend\node_modules\@swc\helpers\_\_update134259705356471930 1
+70E:\minorProject\Project\Frontend\node_modules\react-icons\lia\index.js134242500348781997 0
+72E:\minorProject\Project\Frontend\node_modules\validator\lib\isLatLong.js134242500399305883 0
+62E:\minorProject\Project\Frontend\src\Components\pages\cart.css134242600233193757 0
+88E:\minorProject\Project\Frontend\node_modules\available-typed-arrays\.github\FUNDING.yml134242500159397954 0
 84E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\public\BundleGroup.js134242500027267483 0
-62E:\minorProject\Project\Frontend\src\Components\pages\Cart.jsx134243962269955548 0
+62E:\minorProject\Project\Frontend\src\Components\pages\Cart.jsx134260083704986910 0
 62E:\minorProject\Project\Frontend\node_modules\semver\range.bnf134242500370035190 0
 60E:\minorProject\Project\Frontend\node_modules\is-typed-array134259705698395914 1
 66E:\minorProject\Project\Frontend\src\Components\pages\Dashboard.js134242902250492187 0
@@ -595,13 +601,6 @@
 71E:\minorProject\Project\Frontend\node_modules\react-icons\gr\index.d.ts134242500345698541 0
 63E:\minorProject\Project\Frontend\node_modules\binary-extensions134259705408404008 1
 76E:\minorProject\Project\Frontend\node_modules\which-typed-array\package.json134242500404420406 0
-74E:\minorProject\Project\Frontend\node_modules\minimatch\dist\esm\escape.js134242563732972869 0
-51E:\minorProject\Project\Frontend\node_modules\bn.js134259705408692749 1
-76E:\minorProject\Project\Frontend\node_modules\react-router-dom\dist\index.js134242500361674038 0
-68E:\minorProject\Project\Frontend\node_modules\@swc\helpers\_\_update134259705356471930 1
-70E:\minorProject\Project\Frontend\node_modules\react-icons\lia\index.js134242500348781997 0
-72E:\minorProject\Project\Frontend\node_modules\validator\lib\isLatLong.js134242500399305883 0
-88E:\minorProject\Project\Frontend\node_modules\available-typed-arrays\.github\FUNDING.yml134242500159397954 0
 61E:\minorProject\Project\Frontend\node_modules\brace-expansion134259705409304592 1
 79E:\minorProject\Project\Frontend\node_modules\math-intrinsics\isNegativeZero.js134242500302480331 0
 82E:\minorProject\Project\Frontend\node_modules\node-addon-api\tools\clang-format.js134242500314849540 0
@@ -1821,7 +1820,7 @@
 69E:\minorProject\Project\Frontend\node_modules\semver\functions\lte.js134242500371408171 0
 61E:\minorProject\Project\Frontend\node_modules\sha.js\index.js134242500374526909 0
 68E:\minorProject\Project\Frontend\node_modules\tslib\modules\index.js134242500380041720 0
-63E:\minorProject\Project\Frontend\dist\Frontend.9f367d21.css.map134260075389822850 0
+63E:\minorProject\Project\Frontend\dist\Frontend.9f367d21.css.map134260124000829945 0
 122E:\minorProject\Project\Frontend\node_modules\msgpackr-extract\node_modules\.bin\node-gyp-build-optional-packages-test.ps1134242500312192875 0
 91E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\iframe-seamless.js134242500199530726 0
 81E:\minorProject\Project\Frontend\node_modules\@swc\helpers\esm\_overload_yield.js134242500127240131 0
@@ -2355,7 +2354,7 @@
 72E:\minorProject\Project\Frontend\node_modules\msgpackr\dist\index.js.map134242500310476794 0
 69E:\minorProject\Project\Frontend\node_modules\react-icons\io\index.js134242500347646982 0
 99E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\focusin-focusout-events.js134242500197084337 0
-62E:\minorProject\Project\Frontend\dist\Frontend.f2e19340.js.map134260075391267306 0
+62E:\minorProject\Project\Frontend\dist\Frontend.f2e19340.js.map134260124002246766 0
 64E:\minorProject\Project\Frontend\node_modules\msgpackr\stream.js134242500309603415 0
 55E:\minorProject\Project\Frontend\node_modules\react\umd134259705824536213 1
 92E:\minorProject\Project\Frontend\node_modules\caniuse-lite\data\features\speech-synthesis.js134242500210671357 0
@@ -5699,6 +5698,7 @@
 86E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\requests\PathRequest.js134242500028530236 0
 88E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\requests\TargetRequest.js134242500028610227 0
 92E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\requests\ValidationRequest.js134242500028680041 0
+93E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\requests\WriteBundleRequest.js134242500028760044 0
 57E:\minorProject\Project\Frontend\node_modules\.bin\sha.js134242500010761993 0
 78E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\public\Asset.js134242500027070606 0
 84E:\minorProject\Project\Frontend\node_modules\@parcel\core\src\public\BundleGraph.js134242500027199282 0
@@ -5813,5 +5813,5 @@
 73E:\minorProject\Project\Frontend\node_modules\.bin\update-browserslist-db134242500010937042 0
 77E:\minorProject\Project\Frontend\node_modules\.bin\update-browserslist-db.cmd134242500011007039 0
 77E:\minorProject\Project\Frontend\node_modules\.bin\update-browserslist-db.ps1134242500011055510 0
-59E:\minorProject\Project\Frontend\dist\Frontend.9f367d21.css134260075389784966 0
-58E:\minorProject\Project\Frontend\dist\Frontend.f2e19340.js134260075391146600 0
+59E:\minorProject\Project\Frontend\dist\Frontend.9f367d21.css134260124000807057 0
+58E:\minorProject\Project\Frontend\dist\Frontend.f2e19340.js134260124002138999 0
