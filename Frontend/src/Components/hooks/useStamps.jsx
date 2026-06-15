@@ -37,9 +37,11 @@ export const useStamps = () => {
     try {
       setLoading(true);
 
-      const res = await axios.get(
-        `${API_URL}/stamps`
-      );
+     const res = await axios.get(
+  `${API_URL}/stamps`
+);
+
+console.log("STAMP API RESPONSE:", res.data);
 
       setStamps(res.data);
 
