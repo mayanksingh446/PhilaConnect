@@ -68,12 +68,11 @@ Collector
 </span>
 </Link>
 <button
-className="menu-button"
-onClick={() =>
-setShowSidebar(true)
-}
+  type="button"
+  className="menu-button"
+  onClick={() => setShowSidebar(true)}
 >
-<FaBars />
+  <FaBars />
 </button>
         {/* 🔗 Center Links (30% Structural Layout Configuration) */}
       <ul className="nav-links">
@@ -286,6 +285,167 @@ Dashboard
 </li>
 )
 }
+{/* ================= MOBILE ACTION MENU ================= */}
+
+<li>
+  <a
+    href={
+      user
+        ? "https://wallet-3ro.pages.dev/"
+        : "/login"
+    }
+    target={user ? "_blank" : "_self"}
+    rel="noreferrer"
+    onClick={() => setShowSidebar(false)}
+  >
+    <FaWallet /> Wallet
+  </a>
+</li>
+
+<li>
+  <Link
+    to={user ? "/cart" : "/login"}
+    onClick={() => setShowSidebar(false)}
+  >
+    <FaShoppingCart /> Cart
+    {cartCount > 0 && ` (${cartCount})`}
+  </Link>
+</li>
+
+<li>
+  <button
+    className="mobile-notification-btn"
+    onClick={() =>
+      setShowNotifications(!showNotifications)
+    }
+  >
+    <FaBell />
+    Notifications
+  </button>
+</li>
+
+{
+  showNotifications && (
+    <li className="mobile-notification-list">
+
+      {
+        stamps.length > 0 ? (
+
+          stamps.map((stamp, index) => (
+
+            <div
+              key={index}
+              className="mobile-notification-item"
+            >
+
+              <img
+                src={stamp.image}
+                alt={stamp.name}
+                className="mobile-stamp-image"
+              />
+
+              <div>
+
+                <h4>
+                  {stamp.name}
+                </h4>
+
+                <p>
+                  ₹{stamp.price}
+                </p>
+
+                <p>
+                  Qty: {stamp.quantity || 1}
+                </p>
+
+              </div>
+
+            </div>
+
+          ))
+
+        ) : (
+
+          <div className="mobile-empty-notification">
+
+            <FaBell />
+
+            <p>
+              No notifications available
+            </p>
+
+          </div>
+
+        )
+      }
+
+    </li>
+  )
+}
+
+{user && (
+  <>
+    <li>
+      <Link
+        to={
+          user.role === "admin"
+            ? "/admin-dashboard"
+            : "/user-dashboard"
+        }
+        onClick={() => setShowSidebar(false)}
+      >
+        <FaTachometerAlt /> Dashboard
+      </Link>
+    </li>
+
+    <li>
+      <Link
+        to="/profile"
+        onClick={() => setShowSidebar(false)}
+      >
+        <FaUserCircle /> Profile
+      </Link>
+    </li>
+
+    <li>
+      <button
+        className="mobile-logout-btn"
+        onClick={() => {
+          setShowSidebar(false);
+          handleLogout();
+        }}
+      >
+        Logout
+      </button>
+    </li>
+  </>
+)}
+
+
+{!user && (
+  <>
+    <li>
+      <Link
+        to="/login"
+        onClick={() => setShowSidebar(false)}
+      >
+        Login
+      </Link>
+    </li>
+
+    <li>
+      <Link
+        to="/register"
+        onClick={() => setShowSidebar(false)}
+      >
+        Register
+      </Link>
+    </li>
+  </>
+)}
+
+
+
 </ul>
         {/* ⚙️ Action Control Panel (10% Focus Component Triggers) */}
     <div className="nav-actions">
